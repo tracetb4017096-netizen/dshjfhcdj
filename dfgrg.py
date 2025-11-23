@@ -14,3 +14,4 @@
     summary = f"🔧 Tổng số file đã sửa: {total_modified}"
     print(summary)
     log_entries.append(summary)
+sddfg
